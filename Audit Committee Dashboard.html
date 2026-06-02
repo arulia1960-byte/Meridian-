@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meridian Audit Committee Dashboard</title>
+<style>
+body{font-family:Arial,sans-serif;background:#121826;color:#fff;margin:0}
+.header{padding:20px;background:#1f2937;text-align:center}
+.tabs{display:flex;background:#111827}
+.tab{padding:14px 20px;cursor:pointer;border:none;background:#111827;color:white;flex:1}
+.tab:hover,.active{background:#2563eb}
+.content{display:none;padding:20px}
+.card{background:#1f2937;padding:15px;margin:10px 0;border-radius:10px}
+.black{border-left:8px solid #000}
+.red{border-left:8px solid #dc2626}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #444;padding:8px}
+button{padding:10px 15px;background:#2563eb;color:white;border:none;border-radius:5px;cursor:pointer}
+</style>
+<script>
+function openTab(id){
+ document.querySelectorAll('.content').forEach(x=>x.style.display='none');
+ document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));
+ document.getElementById(id).style.display='block';
+ event.target.classList.add('active');
+}
+function printPDF(){window.print();}
+</script>
+</head>
+<body>
+<div class="header">
+<h1>Meridian Constructions Ltd – Audit Committee Dashboard FY2024</h1>
+<p>Forensic Financial Statement Analysis</p>
+<button onclick="printPDF()">Export / Save as PDF</button>
+</div>
+
+<div class="tabs">
+<button class="tab active" onclick="openTab('t1')">Tab 1: Executive Summary</button>
+<button class="tab" onclick="openTab('t2')">Tab 2: Red Flag Analysis</button>
+<button class="tab" onclick="openTab('t3')">Tab 3: AC Action Centre</button>
+</div>
+
+<div id="t1" class="content" style="display:block">
+<h2>Top 3 Red Flags</h2>
+<div class="card black">
+<h3>#1 Land Advances & Possible Shell/Related Party Transactions</h3>
+<p>₹640 Cr advanced; title deeds missing; ₹360 Cr overdue.</p>
+<p><b>Severity:</b> BLACK</p>
+</div>
+<div class="card black">
+<h3>#2 Section 186 Guarantee Breach</h3>
+<p>Guarantees ₹1,180 Cr vs legal limit ₹192 Cr.</p>
+<p><b>Severity:</b> BLACK</p>
+</div>
+<div class="card red">
+<h3>#3 Receivables Manipulation & Cash Flow Crisis</h3>
+<p>DSO 97 days; hidden loss ₹70–80 Cr; CFO/NI only 0.16.</p>
+<p><b>Severity:</b> RED</p>
+</div>
+</div>
+
+<div id="t2" class="content">
+<h2>Detailed Red Flag Analysis</h2>
+<table>
+<tr><th>Question</th><th>Flag 1</th><th>Flag 2</th><th>Flag 3</th></tr>
+<tr><td>Problem</td><td>Land advances without ownership</td><td>Illegal guarantees</td><td>Receivables & cash mismatch</td></tr>
+<tr><td>Impact ₹</td><td>₹640 Cr</td><td>₹988 Cr excess exposure</td><td>₹70–80 Cr hidden loss</td></tr>
+<tr><td>Evidence</td><td>Missing title deeds</td><td>₹1180 Cr vs ₹192 Cr limit</td><td>DSO 57→97 days</td></tr>
+<tr><td>Auditor</td><td>Documentation incomplete</td><td>Indirect sustainability concern</td><td>Provision adequacy concern</td></tr>
+<tr><td>AC Duty</td><td>Internal controls & RPT oversight</td><td>Compliance & risk oversight</td><td>Financial reporting review</td></tr>
+<tr><td>Whistleblower</td><td>WB-1, WB-4</td><td>No</td><td>WB-2, WB-3</td></tr>
+<tr><td>Control Failure</td><td>Capital approval controls</td><td>Guarantee approval controls</td><td>Credit & collection controls</td></tr>
+<tr><td>Severity</td><td>BLACK</td><td>BLACK</td><td>RED</td></tr>
+<tr><td>Action</td><td>Forensic investigation</td><td>Legal review</td><td>Independent review</td></tr>
+</table>
+</div>
+
+<div id="t3" class="content">
+<h2>Audit Committee Action Centre</h2>
+<h3>Professional Questions</h3>
+<ol>
+<li>Provide counterparty-wise details of ₹640 Cr land advances and identify related parties.</li>
+<li>Why were guarantees exceeding Section 186 limits approved and what shareholder approvals exist?</li>
+<li>Why has DSO increased to 97 days while cash flow deteriorated to only ₹52 Cr?</li>
+</ol>
+
+<h3>Immediate Actions</h3>
+<ul>
+<li>Commission independent forensic audit.</li>
+<li>Seek legal opinion on Section 186 breach.</li>
+<li>Obtain external review of receivables and provisions.</li>
+<li>Meet auditors privately under Section 177.</li>
+</ul>
+</div>
+</body>
+</html>
